@@ -1,0 +1,1651 @@
+{
+  "Complete curriculum": [
+    {
+      "Course Code": "DLES - Discipline-linked Engineering Sciences",
+      "Course Title": "12",
+      "Course Type": "12",
+      "Credits": "12",
+      "Category": "Unknown Category"
+    },
+    {
+      "Course Code": "DE - Discipline Elective",
+      "Course Title": "9",
+      "Course Type": "15",
+      "Credits": "15",
+      "Category": "Unknown Category"
+    },
+    {
+      "Course Code": "OE - Open Elective",
+      "Course Title": "0",
+      "Course Type": "15",
+      "Credits": "15",
+      "Category": "Unknown Category"
+    },
+    {
+      "Course Code": "ME - Multidisciplinary Elective",
+      "Course Title": "0",
+      "Course Type": "21",
+      "Credits": "21",
+      "Category": "Unknown Category"
+    }
+  ],
+  "Foundation Core": [
+    {
+      "Course Code": "BCHY101L",
+      "Course Title": "Engineering Chemistry",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BCHY101P",
+      "Course Title": "Engineering Chemistry Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BCSE101E",
+      "Course Title": "Computer Programming: Python",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BCSE102L",
+      "Course Title": "Structured and Object-Oriented Programming",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BCSE102P",
+      "Course Title": "Structured and Object-Oriented Programming Lab",
+      "Course Type": "Lab Only",
+      "Credits": "2.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BCSE103E",
+      "Course Title": "Computer Programming: Java",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BEEE102L",
+      "Course Title": "Basic Electrical and Electronics Engineering",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BEEE102P",
+      "Course Title": "Basic Electrical and Electronics Engineering Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BENG101L",
+      "Course Title": "Technical English Communication",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BENG101P",
+      "Course Title": "Technical English Communication Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BENG102P",
+      "Course Title": "Technical Report Writing",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BFLE200L",
+      "Course Title": "B.Tech. Foreign Language - 2021onwards",
+      "Course Type": "Basket",
+      "Credits": "2.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BHSM200L",
+      "Course Title": "B.Tech. HSM Elective - 2021 onwards",
+      "Course Type": "Basket",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT101L",
+      "Course Title": "Calculus",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT101P",
+      "Course Title": "Calculus Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT102L",
+      "Course Title": "Differential Equations and Transforms",
+      "Course Type": "Theory Only",
+      "Credits": "4.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT201L",
+      "Course Title": "Complex Variables and Linear Algebra",
+      "Course Type": "Theory Only",
+      "Credits": "4.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT202L",
+      "Course Title": "Probability and Statistics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BMAT202P",
+      "Course Title": "Probability and Statistics Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BPHY101L",
+      "Course Title": "Engineering Physics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Foundation Core"
+    },
+    {
+      "Course Code": "BPHY101P",
+      "Course Title": "Engineering Physics Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Foundation Core"
+    }
+  ],
+  "Discipline-linked Engineering Sciences": [
+    {
+      "Course Code": "BECE102L",
+      "Course Title": "Digital Systems Design",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline-linked Engineering Sciences"
+    },
+    {
+      "Course Code": "BECE102P",
+      "Course Title": "Digital Systems Design Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline-linked Engineering Sciences"
+    },
+    {
+      "Course Code": "BECE204L",
+      "Course Title": "Microprocessors and Microcontrollers",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline-linked Engineering Sciences"
+    },
+    {
+      "Course Code": "BECE204P",
+      "Course Title": "Microprocessors and Microcontrollers Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline-linked Engineering Sciences"
+    },
+    {
+      "Course Code": "BMAT205L",
+      "Course Title": "Discrete Mathematics and Graph Theory",
+      "Course Type": "Theory Only",
+      "Credits": "4.0",
+      "Category": "Discipline-linked Engineering Sciences"
+    }
+  ],
+  "Discipline Core": [
+    {
+      "Course Code": "BCSE202L",
+      "Course Title": "Data Structures and Algorithms",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE202P",
+      "Course Title": "Data Structures and Algorithms Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE203E",
+      "Course Title": "Web Programming",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE204L",
+      "Course Title": "Design and Analysis of Algorithms",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE204P",
+      "Course Title": "Design and Analysis of Algorithms Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE205L",
+      "Course Title": "Computer Architecture and Organization",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE301L",
+      "Course Title": "Software Engineering",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE301P",
+      "Course Title": "Software Engineering Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE302L",
+      "Course Title": "Database Systems",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE302P",
+      "Course Title": "Database Systems Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE303L",
+      "Course Title": "Operating Systems",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE303P",
+      "Course Title": "Operating Systems Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE304L",
+      "Course Title": "Theory of Computation",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE305L",
+      "Course Title": "Embedded Systems",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE306L",
+      "Course Title": "Artificial Intelligence",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE307L",
+      "Course Title": "Compiler Design",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE307P",
+      "Course Title": "Compiler Design Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE308L",
+      "Course Title": "Computer Networks",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE308P",
+      "Course Title": "Computer Networks Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE309L",
+      "Course Title": "Cryptography and Network Security",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Core"
+    },
+    {
+      "Course Code": "BCSE309P",
+      "Course Title": "Cryptography and Network Security Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Core"
+    }
+  ],
+  "Discipline Elective": [
+    {
+      "Course Code": "BCSE206L",
+      "Course Title": "Foundations of Data Science",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE207L",
+      "Course Title": "Programming for Data Science",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE207P",
+      "Course Title": "Programming for Data Science Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE208L",
+      "Course Title": "Data Mining",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE208P",
+      "Course Title": "Data Mining Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE209L",
+      "Course Title": "Machine Learning",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE209P",
+      "Course Title": "Machine Learning Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE310L",
+      "Course Title": "IoT Architectures and Protocols",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE311L",
+      "Course Title": "Sensors and Actuator Devices",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE311P",
+      "Course Title": "Sensors and Actuator Devices Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE312L",
+      "Course Title": "Programming for IoT Boards",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE312P",
+      "Course Title": "Programming for IoT Boards Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE313L",
+      "Course Title": "Fundamentals of Fog and Edge Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE314L",
+      "Course Title": "Privacy and Security in IoT",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE315L",
+      "Course Title": "Wearable Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE316L",
+      "Course Title": "Design of Smart Cities",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE317L",
+      "Course Title": "Information Security",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE318L",
+      "Course Title": "Data Privacy",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE319L",
+      "Course Title": "Penetration Testing and Vulnerability Analysis",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE319P",
+      "Course Title": "Penetration Testing and Vulnerability Analysis Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE320L",
+      "Course Title": "Web Application Security",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE321L",
+      "Course Title": "Malware Analysis",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE321P",
+      "Course Title": "Malware Analysis Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE322L",
+      "Course Title": "Digital Forensics",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE322P",
+      "Course Title": "Digital Forensics Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE323L",
+      "Course Title": "Digital Watermarking and Steganography",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE324L",
+      "Course Title": "Foundations of Blockchain Technology",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE325L",
+      "Course Title": "Introduction to Bitcoin",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE326L",
+      "Course Title": "Blockchain Architecture Design",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE327L",
+      "Course Title": "Smart Contracts",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE327P",
+      "Course Title": "Smart Contracts Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE328L",
+      "Course Title": "Cryptocurrency Technologies",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE329L",
+      "Course Title": "Blockchain and Distributed Ledger Technology",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE329P",
+      "Course Title": "Blockchain and Distributed Ledger Technology Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE330L",
+      "Course Title": "Public Key Infrastructure and Trust Management",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE331L",
+      "Course Title": "Exploratory Data Analysis",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE331P",
+      "Course Title": "Exploratory Data Analysis Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE332L",
+      "Course Title": "Deep Learning",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE332P",
+      "Course Title": "Deep Learning Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE333L",
+      "Course Title": "Statistical Inference",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE334L",
+      "Course Title": "Predictive Analytics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE335L",
+      "Course Title": "Healthcare Data Analytics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE336L",
+      "Course Title": "Financial Data Analytics",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE336P",
+      "Course Title": "Financial Data Analytics Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE391J",
+      "Course Title": "Technical Answers to Real Problems Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE392J",
+      "Course Title": "Design Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE393J",
+      "Course Title": "Laboratory Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE394J",
+      "Course Title": "Product Development Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE396J",
+      "Course Title": "Reading Course",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE397J",
+      "Course Title": "Special Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE398J",
+      "Course Title": "Simulation Project",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE401L",
+      "Course Title": "Internet of Things",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE402L",
+      "Course Title": "Big Data Analytics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE403L",
+      "Course Title": "Digital Image Processing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE404L",
+      "Course Title": "Internet and Web Programming",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE405L",
+      "Course Title": "Advanced Java Programming",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE406L",
+      "Course Title": "NoSQL Databases",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE407L",
+      "Course Title": "Computer Vision",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE408L",
+      "Course Title": "Cloud Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE409L",
+      "Course Title": "Natural Language Processing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE410L",
+      "Course Title": "Cyber Security",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE411L",
+      "Course Title": "Robotics and Automation",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE412L",
+      "Course Title": "Parallel Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE413L",
+      "Course Title": "Soft Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE414L",
+      "Course Title": "High Performance Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE431L",
+      "Course Title": "Fundamentals of Quantum Computing",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BCSE432E",
+      "Course Title": "Reinforcement Learning",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "4.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BECM302E",
+      "Course Title": "Augmented and Virtual Reality",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "4.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BEEE303L",
+      "Course Title": "Control Systems",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Discipline Elective"
+    },
+    {
+      "Course Code": "BEEE303P",
+      "Course Title": "Control Systems Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Discipline Elective"
+    }
+  ],
+  "Projects and Internship": [
+    {
+      "Course Code": "BCSE399J",
+      "Course Title": "Summer Industrial Internship",
+      "Course Type": "Project",
+      "Credits": "1.0",
+      "Category": "Projects and Internship"
+    },
+    {
+      "Course Code": "BCSE497J",
+      "Course Title": "Project - I",
+      "Course Type": "Project",
+      "Credits": "3.0",
+      "Category": "Projects and Internship"
+    },
+    {
+      "Course Code": "BCSE498J",
+      "Course Title": "Project - II / Internship",
+      "Course Type": "Project",
+      "Credits": "5.0",
+      "Category": "Projects and Internship"
+    },
+    {
+      "Course Code": "BCSE499J",
+      "Course Title": "One Semester Internship",
+      "Course Type": "Project",
+      "Credits": "14.0",
+      "Category": "Projects and Internship"
+    }
+  ],
+  "Open Elective": [
+    {
+      "Course Code": "BCLE201L",
+      "Course Title": "Construction Materials",
+      "Course Type": "Theory Only",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BCSE355L",
+      "Course Title": "AWS Solutions Architect",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BECE201L",
+      "Course Title": "Electronic Materials and Devices",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BECE203L",
+      "Course Title": "Circuit Theory",
+      "Course Type": "Theory Only",
+      "Credits": "4.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BEEE201L",
+      "Course Title": "Electronic Materials",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BEEE202L",
+      "Course Title": "Electromagnetic Theory",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM201L",
+      "Course Title": "Mass Communication",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM202L",
+      "Course Title": "Rural Development",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM203L",
+      "Course Title": "Introduction to Psychology",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM204L",
+      "Course Title": "Industrial Psychology",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM205L",
+      "Course Title": "Development Economics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM206L",
+      "Course Title": "International Economics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM207L",
+      "Course Title": "Engineering Economics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM208L",
+      "Course Title": "Economics of Strategy",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM209L",
+      "Course Title": "Game Theory",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM210E",
+      "Course Title": "Econometrics",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM211L",
+      "Course Title": "Behavioral Economics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM212L",
+      "Course Title": "Mathematics for Economic Analysis",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM213L",
+      "Course Title": "Corporate Social Responsibility",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM214L",
+      "Course Title": "Political Science",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM215L",
+      "Course Title": "International Relations",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM216L",
+      "Course Title": "Indian Culture and Heritage",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM217L",
+      "Course Title": "Contemporary India",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM218L",
+      "Course Title": "Financial Management",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM219L",
+      "Course Title": "Principles of Accounting",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM220L",
+      "Course Title": "Financial Markets and Institutions",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM221L",
+      "Course Title": "Economics of Money, Banking and Financial Markets",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM222L",
+      "Course Title": "Security Analysis and Portfolio Management",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM223L",
+      "Course Title": "Options , Futures and other Derivatives",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM224L",
+      "Course Title": "Fixed Income Securities",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM225L",
+      "Course Title": "Personal Finance",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM226L",
+      "Course Title": "Corporate Finance",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM227L",
+      "Course Title": "Financial Statement Analysis",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM228L",
+      "Course Title": "Cost and Management Accounting",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM229L",
+      "Course Title": "Mind, Embodiment and Technology",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM230L",
+      "Course Title": "Health Humanities in Biotechnological Era",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM231L",
+      "Course Title": "Reproductive Choices for a Sustainable Society",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM232L",
+      "Course Title": "Introduction to Sustainable Aging",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM233L",
+      "Course Title": "Environmental Psychology",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM235E",
+      "Course Title": "Psychology of Wellness",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BHUM236L",
+      "Course Title": "Taxation",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BITE202L",
+      "Course Title": "Digital Logic and Microprocessors",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BITE202P",
+      "Course Title": "Digital Logic and Microprocessors Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BMEE102P",
+      "Course Title": "Engineering Design Visualisation Lab",
+      "Course Type": "Lab Only",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BMEE201L",
+      "Course Title": "Engineering Mechanics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BMGT108L",
+      "Course Title": "Entrepreneurship",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BMGT109L",
+      "Course Title": "Introduction to Intellectual Property",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY201L",
+      "Course Title": "Optics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY202L",
+      "Course Title": "Classical Mechanics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY203L",
+      "Course Title": "Quantum Mechanics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY301E",
+      "Course Title": "Computational Physics",
+      "Course Type": "Embedded Theory and Lab",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY302P",
+      "Course Title": "Physics Lab",
+      "Course Type": "Lab Only",
+      "Credits": "1.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY401L",
+      "Course Title": "Solid State Physics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY402L",
+      "Course Title": "Electromagnetic Theory",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY403L",
+      "Course Title": "Atomic and Nuclear Physics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "BPHY404L",
+      "Course Title": "Statistical Mechanics",
+      "Course Type": "Theory Only",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC105M",
+      "Course Title": "Emotional Intelligence",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC118M",
+      "Course Title": "Practical Machine Learning with Tensorflow",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC121M",
+      "Course Title": "Leadership",
+      "Course Type": "Online Course",
+      "Credits": "1.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC122M",
+      "Course Title": "Educational Leadership",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC133M",
+      "Course Title": "E-Business",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC134M",
+      "Course Title": "Innovation, Business Models and Entrepreneurship",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC137M",
+      "Course Title": "Intellectual Property Rights and Competition Law",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC138M",
+      "Course Title": "Patent Search for Engineers and Lawyers",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC158M",
+      "Course Title": "Reinforcement Learning",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC161M",
+      "Course Title": "Data Science for Engineers",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC177M",
+      "Course Title": "Drug Delivery: Principles and Engineering",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC181M",
+      "Course Title": "WildLife Conservation",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC188M",
+      "Course Title": "Ethical Hacking",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC207M",
+      "Course Title": "Electronic Waste Management - Issues And Challenges",
+      "Course Type": "Online Course",
+      "Credits": "1.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC282M",
+      "Course Title": "Waste to Energy Conversion",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC359M",
+      "Course Title": "Analog Circuits and Systems through SPICE Simulation",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC365M",
+      "Course Title": "Evolution of Air Interface towards 5G",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC384M",
+      "Course Title": "Entrepreneurship Essentials",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC387M",
+      "Course Title": "Introduction to Environmental Economics",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC388M",
+      "Course Title": "Energy Resources, Economics and Environment",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC391M",
+      "Course Title": "Effective Writing",
+      "Course Type": "Online Course",
+      "Credits": "1.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC395M",
+      "Course Title": "Speaking Effectively",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC399M",
+      "Course Title": "English Literature for competitive Exams",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC400M",
+      "Course Title": "Language and Mind",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC401M",
+      "Course Title": "The Nineteenth - Century English Novel",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC402M",
+      "Course Title": "Introduction to World Literature",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC404M",
+      "Course Title": "Patent Law for Engineers and Scientists",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC405M",
+      "Course Title": "Economic Growth & Development",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC408M",
+      "Course Title": "English Literature of the Romantic Period, 1798 - 1832",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC475M",
+      "Course Title": "IC Engines and Gas Turbines",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC495M",
+      "Course Title": "Foundation Course in Managerial Economics",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC496M",
+      "Course Title": "Engineering Econometrics",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC540M",
+      "Course Title": "Deep Learning for Computer Vision",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC565M",
+      "Course Title": "Technologies for Clean and Renewable Energy Production",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC575M",
+      "Course Title": "Wildlife Ecology",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC584M",
+      "Course Title": "Accreditation And Outcome Based Learning",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC587M",
+      "Course Title": "Economics of Banking and Finance Markets",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC599M",
+      "Course Title": "Leadership and Team Effectiveness",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC604M",
+      "Course Title": "Entrepreneurship and IP Strategy",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC606M",
+      "Course Title": "Ecology and Environment",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC624M",
+      "Course Title": "Industrial Safety Engineering",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC637M",
+      "Course Title": "Psychology Of Learning",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC642M",
+      "Course Title": "Conservation Economics",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC649M",
+      "Course Title": "Energy Resources, Economics, and Sustainability",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC654M",
+      "Course Title": "The Evolution of the Earth and Life",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    },
+    {
+      "Course Code": "CFOC738M",
+      "Course Title": "Environmental Impact Assessment",
+      "Course Type": "Online Course",
+      "Credits": "3.0",
+      "Category": "Open Elective"
+    }
+  ],
+  "Bridge Course": [
+    {
+      "Course Code": "BENG101N",
+      "Course Title": "Effective English Communication",
+      "Course Type": "Lab Only",
+      "Credits": "2.0",
+      "Category": "Bridge Course"
+    }
+  ],
+  "Non-graded Core Requirement": [
+    {
+      "Course Code": "BCHY102N",
+      "Course Title": "Environmental Sciences",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Non-graded Core Requirement"
+    },
+    {
+      "Course Code": "BCSE101N",
+      "Course Title": "Introduction to Engineering",
+      "Course Type": "Project",
+      "Credits": "1.0",
+      "Category": "Non-graded Core Requirement"
+    },
+    {
+      "Course Code": "BEXC100N",
+      "Course Title": "Extracurricular Activities / Co-Curricular Activities - B.Tech. Programmes",
+      "Course Type": "Basket",
+      "Credits": "2.0",
+      "Category": "Non-graded Core Requirement"
+    },
+    {
+      "Course Code": "BHUM101N",
+      "Course Title": "Ethics and Values",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Non-graded Core Requirement"
+    },
+    {
+      "Course Code": "BSSC101N",
+      "Course Title": "Essence of Traditional Knowledge",
+      "Course Type": "Online Course",
+      "Credits": "2.0",
+      "Category": "Non-graded Core Requirement"
+    }
+  ]
+}
